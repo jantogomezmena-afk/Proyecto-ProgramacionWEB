@@ -1,0 +1,105 @@
+/* Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header{
+    color: white;
+    background-color: blueviolet;
+    height: 150px;
+    font-family: "Lato", sans-serif;
+    font-size: 80px;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    border-radius: 20px;
+    margin: 10px;
+
+}
+main{
+    display: flex;
+    padding: 0px;
+    margin: 0px;
+    width: 100%;
+    height: 100vh;
+    flex-direction: row;
+
+}
+.item2{
+    transform: translateY(-100%);
+    transition: transform 0.4s ease;
+    overflow: hidden;
+}
+.c:hover .item2{
+    transform: translateY(0);
+}
+
+.c{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    margin: 9px;
+    padding: 0%;
+    border: 8px solid #520d54;
+    border-radius: 12px;
+    border-bottom: -30%;
+    overflow: hidden;
+}
+
+.item{
+    height: 100px;
+    color: violet;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+.men{
+    flex-direction: column;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    height: auto;
+    width: 100%;
+}
+.item1{
+    height: 100px;
+    color: rgb(86, 4, 83);
+    text-align: center;
+    font-family: "Lato", sans-serif;
+    font-size: 40px;
+    margin: 8px;
+}
+
+.FOTO{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    margin: 5px;
+    border: 15px;
+    border-color: blueviolet;
+    padding: 0% ;
+}
+
+.FOTO img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background-color: #0b0b0d;
+    color: #555;
+    font-size: 14px;
+    margin-top: 1%;
+}

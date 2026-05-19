@@ -28,15 +28,6 @@ main{
     flex-direction: row;
 
 }
-.item2{
-    transform: translateY(-100%);
-    transition: transform 0.4s ease;
-    overflow: hidden;
-}
-.c:hover .item2{
-    transform: translateY(0);
-}
-
 .c{
     display: flex;
     flex-direction: column;
@@ -48,11 +39,11 @@ main{
     border: 8px solid #520d54;
     border-radius: 12px;
     border-bottom: -30%;
-    overflow: hidden;
 }
 
-.item{
-    height: 100px;
+
+
+.item2{
     color: violet;
     display: flex;
     justify-content: center;
@@ -69,12 +60,36 @@ main{
     width: 100%;
 }
 .item1{
-    height: 100px;
+    height: 80px;
     color: rgb(86, 4, 83);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
     text-align: center;
     font-family: "Lato", sans-serif;
     font-size: 40px;
     margin: 8px;
+}
+
+.item3{
+    color: #520d54;
+    display: flex;
+    flex-direction: column;
+    justify-content: baseline;
+    height: 100%;
+    width: auto;
+    margin-top: -50px;
+    margin-right: 20px;
+}
+
+.item4{
+    color: #520d54;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
 }
 
 .FOTO{
@@ -83,7 +98,7 @@ main{
     flex-direction: column;
     height: 100%;
     width: 100%;
-    margin: 5px;
+    margin: 10px;
     border: 15px;
     border-color: blueviolet;
     padding: 0% ;
@@ -102,4 +117,10 @@ footer {
     color: #555;
     font-size: 14px;
     margin-top: 1%;
+}a {
+    color: inherit;            /* Hereda el color del texto del elemento padre */
+    text-decoration: none;     /* Elimina el subrayado por defecto */
+    cursor: default;           /* Opcional: elimina la mano del cursor si no quieres que parezca un link */
 }
+
+
